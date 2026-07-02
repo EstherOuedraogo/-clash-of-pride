@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Clash of Pride — USA vs Bosnie-Herzégovine · Round of 16</title>
+<meta name="description" content="USA vs Bosnie-Herzégovine, Round of 16, FIFA World Cup 2026. Fais ton pronostic et vis le match.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --violet-deep:#1B0B3B;
+    --violet-electric:#6D28D9;
+    --violet-glow:#A78BFA;
+    --off-white:#F6F4FB;
+    --ink:#0B0612;
+    --gold:#FFC53D;
+    --font-display:'Unbounded', sans-serif;
+    --font-body:'Inter', sans-serif;
+    --font-mono:'JetBrains Mono', monospace;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:var(--font-body);
+    background:var(--off-white);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  :focus-visible{outline:3px solid var(--gold); outline-offset:3px;}
+
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:.75rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:700;
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:100svh;
+    display:flex;
+    align-items:flex-end;
+    background:#0d0518 url('hero.png') center 30%/cover no-repeat;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; inset:0;
+    background:
+      linear-gradient(to top, rgba(10,5,18,.96) 0%, rgba(10,5,18,.65) 28%, rgba(20,10,40,.15) 55%, rgba(10,5,18,.55) 100%);
+  }
+  .hero-content{
+    position:relative;
+    z-index:2;
+    width:100%;
+    padding:6rem 1.5rem 3.5rem;
+    max-width:1180px;
+    margin:0 auto;
+  }
+  .hero .eyebrow{color:var(--gold);}
+  .hero h1{
+    font-family:var(--font-display);
+    font-weight:900;
+    color:#fff;
+    font-size:clamp(2.6rem, 9vw, 6.5rem);
+    line-height:.95;
+    letter-spacing:-.01em;
+    margin:.6rem 0 .3rem;
+  }
+  .hero h1 span{
+    -webkit-text-stroke: 2px var(--gold);
+    color:transparent;
+  }
+  .hero .matchup{
+    font-family:var(--font-display);
+    font-weight:600;
+    color:var(--violet-glow);
+    font-size:clamp(1rem, 2.6vw, 1.5rem);
+    margin-bottom:1.4rem;
+  }
+  .meta-row{
+    display:flex; flex-wrap:wrap; gap:.6rem;
+    margin-bottom:2rem;
+  }
+  .pill{
+    font-family:var(--font-mono);
+    font-size:.78rem;
+    color:#fff;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.22);
+    backdrop-filter:blur(6px);
+    padding:.5rem .9rem;
+    border-radius:999px;
+  }
+  .cta-row{display:flex; flex-wrap:wrap; gap:.9rem;}
+  .btn{
+    font-family:var(--font-body);
+    font-weight:700;
+    font-size:.95rem;
+    padding:.95rem 1.7rem;
+    border-radius:999px;
+    border:2px solid transparent;
+    cursor:pointer;
+    transition:transform .18s ease, box-shadow .18s ease;
+    text-decoration:none;
+    display:inline-block;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{
+    background:var(--gold); color:var(--ink);
+    box-shadow:0 8px 24px rgba(255,197,61,.35);
+  }
+  .btn-ghost{
+    background:transparent; color:#fff; border-color:rgba(255,255,255,.5);
+  }
+
+  /* ---------- MARQUEE ---------- */
+  .marquee{
+    background:var(--ink);
+    color:var(--off-white);
+    overflow:hidden;
+    white-space:nowrap;
+    padding:.75rem 0;
+    border-top:1px solid var(--violet-electric);
+    border-bottom:1px solid var(--violet-electric);
+  }
+  .marquee-track{
+    display:inline-block;
+    font-family:var(--font-mono);
+    font-size:.85rem;
+    letter-spacing:.08em;
+    animation:scroll 26s linear infinite;
+  }
+  .marquee-track span{color:var(--gold); padding:0 .6em;}
+  @keyframes scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  section{padding:5rem 1.5rem;}
+  .wrap{max-width:1180px; margin:0 auto;}
+
+  /* ---------- COUNTDOWN ---------- */
+  .countdown-section{
+    background:radial-gradient(120% 140% at 20% -10%, var(--violet-electric), var(--violet-deep) 60%);
+    color:#fff;
+    text-align:center;
+  }
+  .countdown-section h2{
+    font-family:var(--font-display); font-weight:800;
+    font-size:clamp(1.4rem, 4vw, 2.2rem);
+    margin-bottom:2rem;
+  }
+  .clock{
+    display:flex; justify-content:center; gap:clamp(.6rem,3vw,1.6rem);
+    flex-wrap:wrap;
+  }
+  .clock-unit{
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.18);
+    border-radius:18px;
+    padding:1.1rem 1.4rem;
+    min-width:88px;
+  }
+  .clock-unit .num{
+    font-family:var(--font-mono); font-weight:700;
+    font-size:clamp(1.8rem, 5vw, 2.8rem);
+    color:var(--gold);
+  }
+  .clock-unit .lbl{
+    font-family:var(--font-mono); font-size:.7rem;
+    letter-spacing:.12em; text-transform:uppercase; opacity:.75;
+  }
+
+  /* ---------- PREDICTIONS ---------- */
+  .predict-section{background:var(--off-white);}
+  .predict-header{max-width:640px; margin-bottom:2.6rem;}
+  .predict-header .eyebrow{color:var(--violet-electric);}
+  .predict-header h2{
+    font-family:var(--font-display); font-weight:800;
+    font-size:clamp(1.8rem, 5vw, 2.8rem);
+    margin:.5rem 0 .7rem;
+  }
+  .predict-header p{color:#4a4459; font-size:1.02rem; line-height:1.5;}
+
+  .card{
+    background:#fff;
+    border:1px solid #e6e1f2;
+    border-radius:24px;
+    padding:1.8rem;
+    box-shadow:0 10px 30px rgba(27,11,59,.06);
+  }
+  .card + .card{margin-top:1.5rem;}
+  .card h3{
+    font-family:var(--font-display); font-weight:700;
+    font-size:1.15rem; margin-bottom:1.1rem;
+  }
+
+  /* Winner vote */
+  .vote-options{display:grid; grid-template-columns:1fr 1fr 1fr; gap:.8rem;}
+  @media (max-width:600px){.vote-options{grid-template-columns:1fr;}}
+  .vote-btn{
+    font-family:var(--font-body); font-weight:700; font-size:.95rem;
+    padding:1.1rem .8rem;
+    border-radius:16px;
+    border:2px solid #e6e1f2;
+    background:#faf9fd;
+    cursor:pointer;
+    transition:all .15s ease;
+    text-align:center;
+  }
+  .vote-btn:hover{border-color:var(--violet-electric);}
+  .vote-btn.selected{
+    border-color:var(--violet-electric);
+    background:var(--violet-electric);
+    color:#fff;
+  }
+  .vote-feedback{
+    margin-top:1rem; font-size:.92rem; color:var(--violet-electric);
+    font-weight:600; min-height:1.3em;
+  }
+
+  /* Score predictor */
+  .score-form{display:flex; align-items:center; gap:.9rem; flex-wrap:wrap;}
+  .score-form .team-lbl{font-weight:600; font-size:.9rem; min-width:150px;}
+  .score-input{
+    width:64px; font-family:var(--font-mono); font-size:1.4rem; text-align:center;
+    padding:.6rem; border-radius:12px; border:2px solid #e6e1f2;
+  }
+  .score-vs{font-family:var(--font-display); font-weight:800; color:var(--violet-electric);}
+  .score-submit{margin-top:1.2rem;}
+  .score-result{
+    margin-top:1rem; font-size:.92rem; font-weight:600; color:var(--ink);
+    background:#f3effa; border-radius:12px; padding:.8rem 1rem; display:none;
+  }
+
+  /* MOTM */
+  .motm-options{display:grid; grid-template-columns:1fr 1fr; gap:.9rem;}
+  @media (max-width:600px){.motm-options{grid-template-columns:1fr;}}
+  .motm-btn{
+    border:2px solid #e6e1f2; background:#faf9fd; border-radius:16px;
+    padding:1rem; cursor:pointer; text-align:left;
+    font-family:var(--font-body); font-weight:700; font-size:.95rem;
+  }
+  .motm-btn .sub{display:block; font-weight:500; font-size:.78rem; color:#786f8c; margin-top:.2rem;}
+  .motm-btn.selected{border-color:var(--gold); background:#fff8e8;}
+
+  .share-row{display:flex; align-items:center; gap:.9rem; flex-wrap:wrap; margin-top:.4rem;}
+  .btn-share{
+    background:var(--ink); color:#fff; font-weight:700; font-size:.9rem;
+    padding:.85rem 1.4rem; border-radius:999px; border:none; cursor:pointer;
+  }
+  .share-note{font-size:.82rem; color:#786f8c;}
+
+  /* ---------- NARRATIVE ---------- */
+  .narrative{
+    background:var(--ink); color:var(--off-white);
+    display:grid; grid-template-columns:1fr 1fr; gap:2.5rem; align-items:center;
+  }
+  @media (max-width:800px){.narrative{grid-template-columns:1fr;}}
+  .narrative .eyebrow{color:var(--violet-glow);}
+  .narrative blockquote{
+    font-family:var(--font-display); font-weight:600;
+    font-size:clamp(1.4rem, 3.4vw, 2.1rem); line-height:1.25;
+    margin-top:.6rem;
+  }
+  .narrative p{color:#b9b0cc; margin-top:1.2rem; line-height:1.6;}
+
+  /* ---------- FINAL CTA ---------- */
+  .final-cta{
+    background:linear-gradient(135deg, var(--violet-deep), var(--violet-electric));
+    color:#fff; text-align:center;
+  }
+  .final-cta h2{
+    font-family:var(--font-display); font-weight:900;
+    font-size:clamp(2rem, 6vw, 3.4rem); line-height:1.05; margin-bottom:1.4rem;
+  }
+
+  footer{
+    background:var(--ink); color:#9186a3;
+    text-align:center; padding:2.2rem 1.5rem; font-size:.85rem;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    .marquee-track{animation:none;}
+    .btn:hover{transform:none;}
+  }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-content">
+    <p class="eyebrow">Round of 16 · FIFA World Cup 2026</p>
+    <h1>THE CLASH<br>OF <span>PRIDE</span></h1>
+    <p class="matchup">États-Unis — Bosnie-Herzégovine</p>
+    <div class="meta-row">
+      <span class="pill">📅 Jeudi 2 juillet 2026</span>
+      <span class="pill">📍 San Francisco Bay Area</span>
+      <span class="pill">⚽ Coup d'envoi 18h00</span>
+    </div>
+    <div class="cta-row">
+      <a href="#predict" class="btn btn-primary">Fais ton pronostic</a>
+      <a href="#countdown" class="btn btn-ghost">Voir le compte à rebours</a>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    ROUND OF 16 <span>•</span> 2 JUILLET 2026 <span>•</span> SAN FRANCISCO BAY AREA <span>•</span> THE CLASH OF PRIDE <span>•</span>
+    ROUND OF 16 <span>•</span> 2 JUILLET 2026 <span>•</span> SAN FRANCISCO BAY AREA <span>•</span> THE CLASH OF PRIDE <span>•</span>
+  </div>
+</div>
+
+<section class="countdown-section" id="countdown">
+  <div class="wrap">
+    <h2>Coup d'envoi dans</h2>
+    <div class="clock" id="clock">
+      <div class="clock-unit"><div class="num" id="cd-days">00</div><div class="lbl">Jours</div></div>
+      <div class="clock-unit"><div class="num" id="cd-hours">00</div><div class="lbl">Heures</div></div>
+      <div class="clock-unit"><div class="num" id="cd-mins">00</div><div class="lbl">Min</div></div>
+      <div class="clock-unit"><div class="num" id="cd-secs">00</div><div class="lbl">Sec</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="predict-section" id="predict">
+  <div class="wrap">
+    <div class="predict-header">
+      <p class="eyebrow">Sois dans le match</p>
+      <h2>Fais ton pronostic</h2>
+      <p>Trois défis rapides. Ton choix reste enregistré sur cet appareil — reviens après le coup de sifflet final pour voir si tu avais vu juste.</p>
+    </div>
+
+    <div class="card">
+      <h3>🏆 Qui va l'emporter ?</h3>
+      <div class="vote-options" id="winner-vote">
+        <button class="vote-btn" data-choice="usa">🇺🇸 États-Unis</button>
+        <button class="vote-btn" data-choice="draw">🤝 Match nul</button>
+        <button class="vote-btn" data-choice="bih">🇧🇦 Bosnie-Herzégovine</button>
+      </div>
+      <p class="vote-feedback" id="winner-feedback"></p>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Prédis le score exact</h3>
+      <form class="score-form" id="score-form">
+        <span class="team-lbl">🇺🇸 États-Unis</span>
+        <input class="score-input" type="number" min="0" max="15" id="score-usa" required>
+        <span class="score-vs">—</span>
+        <input class="score-input" type="number" min="0" max="15" id="score-bih" required>
+        <span class="team-lbl">🇧🇦 Bosnie-Herzégovine</span>
+      </form>
+      <button class="btn btn-primary score-submit" id="score-submit-btn">Valider mon pronostic</button>
+      <p class="score-result" id="score-result"></p>
+    </div>
+
+    <div class="card">
+      <h3>⭐ Homme du match ?</h3>
+      <div class="motm-options" id="motm-vote">
+        <button class="motm-btn" data-choice="pulisic">Christian Pulisic<span class="sub">Capitaine, USA</span></button>
+        <button class="motm-btn" data-choice="dzeko">Edin Džeko<span class="sub">Capitaine, Bosnie-Herzégovine</span></button>
+      </div>
+    </div>
+
+    <div class="share-row">
+      <button class="btn-share" id="share-btn">Partager mon pronostic</button>
+      <span class="share-note" id="share-note">Choisis d'abord un vainqueur et un score ⬆️</span>
+    </div>
+  </div>
+</section>
+
+<section class="narrative">
+  <div>
+    <p class="eyebrow">Plus qu'un match</p>
+  </div>
+  <div>
+    <blockquote>« Deux nations, une seule nuit. Un pays qui rêve de confirmer sa place parmi les grands, un autre qui refuse de baisser les yeux devant les favoris. »</blockquote>
+    <p>Home soil contre esprit d'outsider. Ce Round of 16 n'est pas qu'une étape du tableau — c'est un test de caractère pour deux générations de joueurs.</p>
+  </div>
+</section>
+
+<section class="final-cta">
+  <div class="wrap">
+    <h2>Entre dans<br>l'histoire</h2>
+    <a href="#predict" class="btn btn-primary">Je fais mon pronostic</a>
+  </div>
+</section>
+
+<footer>
+  <p>THE CLASH OF PRIDE — Round of 16, FIFA World Cup 2026 · Page non officielle, réalisée pour l'ambiance du match.</p>
+</footer>
+
+<script>
+  // ---------- Countdown ----------
+  const kickoff = new Date("2026-07-02T18:00:00-07:00").getTime();
+  function updateClock(){
+    const now = Date.now();
+    let diff = kickoff - now;
+    const els = {
+      d: document.getElementById('cd-days'),
+      h: document.getElementById('cd-hours'),
+      m: document.getElementById('cd-mins'),
+      s: document.getElementById('cd-secs'),
+    };
+    if(diff <= 0){
+      els.d.textContent = '⚡'; els.h.textContent='LIVE'; els.m.textContent=''; els.s.textContent='';
+      return;
+    }
+    const day = Math.floor(diff/86400000); diff -= day*86400000;
+    const hr = Math.floor(diff/3600000); diff -= hr*3600000;
+    const min = Math.floor(diff/60000); diff -= min*60000;
+    const sec = Math.floor(diff/1000);
+    els.d.textContent = String(day).padStart(2,'0');
+    els.h.textContent = String(hr).padStart(2,'0');
+    els.m.textContent = String(min).padStart(2,'0');
+    els.s.textContent = String(sec).padStart(2,'0');
+  }
+  updateClock();
+  setInterval(updateClock, 1000);
+
+  // ---------- Winner vote ----------
+  const winnerLabels = {usa:'États-Unis 🇺🇸', draw:'un match nul 🤝', bih:'la Bosnie-Herzégovine 🇧🇦'};
+  const winnerButtons = document.querySelectorAll('#winner-vote .vote-btn');
+  const winnerFeedback = document.getElementById('winner-feedback');
+  let myWinnerPick = localStorage.getItem('cop_winner_pick');
+
+  function paintWinner(){
+    winnerButtons.forEach(b => b.classList.toggle('selected', b.dataset.choice === myWinnerPick));
+    if(myWinnerPick){
+      winnerFeedback.textContent = `Ton pronostic : ${winnerLabels[myWinnerPick]}. On se retrouve après le coup de sifflet final !`;
+    }
+  }
+  winnerButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      myWinnerPick = btn.dataset.choice;
+      localStorage.setItem('cop_winner_pick', myWinnerPick);
+      paintWinner();
+      updateShareNote();
+    });
+  });
+  paintWinner();
+
+  // ---------- Score predictor ----------
+  const scoreForm = document.getElementById('score-form');
+  const scoreResult = document.getElementById('score-result');
+  const scoreUsaInput = document.getElementById('score-usa');
+  const scoreBihInput = document.getElementById('score-bih');
+  let mySavedScore = JSON.parse(localStorage.getItem('cop_score_pick') || 'null');
+  if(mySavedScore){
+    scoreUsaInput.value = mySavedScore.usa;
+    scoreBihInput.value = mySavedScore.bih;
+  }
+  document.getElementById('score-submit-btn').addEventListener('click', (e) => {
+    e.preventDefault();
+    if(!scoreForm.reportValidity()) return;
+    const usa = parseInt(scoreUsaInput.value, 10);
+    const bih = parseInt(scoreBihInput.value, 10);
+    mySavedScore = {usa, bih};
+    localStorage.setItem('cop_score_pick', JSON.stringify(mySavedScore));
+    let msg;
+    if(usa > bih) msg = `Score serré ou correction, tu paries sur ${usa}-${bih} pour les États-Unis. Audacieux.`;
+    else if(bih > usa) msg = `${bih}-${usa} pour la Bosnie-Herzégovine — tu crois à l'exploit.`;
+    else msg = `${usa}-${bih}, tu vois un match nul et suspendu jusqu'au bout.`;
+    scoreResult.textContent = msg;
+    scoreResult.style.display = 'block';
+    updateShareNote();
+  });
+  if(mySavedScore){
+    scoreResult.textContent = `Pronostic enregistré : ${mySavedScore.usa}-${mySavedScore.bih}.`;
+    scoreResult.style.display = 'block';
+  }
+
+  // ---------- MOTM ----------
+  const motmButtons = document.querySelectorAll('#motm-vote .motm-btn');
+  let myMotm = localStorage.getItem('cop_motm_pick');
+  function paintMotm(){
+    motmButtons.forEach(b => b.classList.toggle('selected', b.dataset.choice === myMotm));
+  }
+  motmButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      myMotm = btn.dataset.choice;
+      localStorage.setItem('cop_motm_pick', myMotm);
+      paintMotm();
+    });
+  });
+  paintMotm();
+
+  // ---------- Share ----------
+  const shareNote = document.getElementById('share-note');
+  function updateShareNote(){
+    if(myWinnerPick && mySavedScore){
+      shareNote.textContent = 'Prêt à partager 👇';
+    }
+  }
+  updateShareNote();
+
+  document.getElementById('share-btn').addEventListener('click', async () => {
+    if(!myWinnerPick){
+      shareNote.textContent = 'Choisis d\'abord un vainqueur ⬆️';
+      return;
+    }
+    const scoreTxt = mySavedScore ? `${mySavedScore.usa}-${mySavedScore.bih}` : '?';
+    const text = `Mon pronostic pour USA vs Bosnie-Herzégovine (Round of 16, World Cup 2026) : ${winnerLabels[myWinnerPick]}, score ${scoreTxt}. Et toi ?`;
+    if(navigator.share){
+      try{ await navigator.share({text, title:'The Clash of Pride'}); }
+      catch(e){ /* user cancelled */ }
+    } else {
+      try{
+        await navigator.clipboard.writeText(text);
+        shareNote.textContent = 'Copié dans le presse-papiers ✅';
+      }catch(e){
+        shareNote.textContent = text;
+      }
+    }
+  });
+</script>
+
+</body>
+</html>
