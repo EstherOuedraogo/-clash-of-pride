@@ -3,8 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Clash of Pride — USA vs Bosnie-Herzégovine · Round of 16</title>
-<meta name="description" content="USA vs Bosnie-Herzégovine, Round of 16, FIFA World Cup 2026. Fais ton pronostic et vis le match.">
+<title>The Clash of Pride — USA vs Belgique · Huitièmes de finale</title>
+<meta name="description" content="USA vs Belgique, huitièmes de finale, FIFA World Cup 2026, lundi 6 juillet à Seattle. Fais ton pronostic et vis le match.">
+
+<!-- Open Graph : LinkedIn, Facebook, Threads -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Clash of Pride — USA vs Belgique">
+<meta property="og:description" content="Huitièmes de finale · FIFA World Cup 2026 · Lundi 6 juillet à Seattle. Fais ton pronostic avant le coup d'envoi.">
+<meta property="og:image" content="https://clash-of-pride.vercel.app/hero.png">
+<meta property="og:url" content="https://clash-of-pride.vercel.app">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Clash of Pride — USA vs Belgique">
+<meta name="twitter:description" content="Huitièmes de finale · FIFA World Cup 2026 · Lundi 6 juillet à Seattle. Fais ton pronostic avant le coup d'envoi.">
+<meta name="twitter:image" content="https://clash-of-pride.vercel.app/hero.png">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -155,6 +169,10 @@
   .countdown-section h2{
     font-family:var(--font-display); font-weight:800;
     font-size:clamp(1.4rem, 4vw, 2.2rem);
+    margin-bottom:1.4rem;
+  }
+  .countdown-section .sub{
+    font-family:var(--font-mono); font-size:.85rem; color:var(--violet-glow);
     margin-bottom:2rem;
   }
   .clock{
@@ -177,6 +195,71 @@
     font-family:var(--font-mono); font-size:.7rem;
     letter-spacing:.12em; text-transform:uppercase; opacity:.75;
   }
+
+  /* ---------- MATCH INFO PANEL ---------- */
+  .info-section{background:var(--ink); color:var(--off-white);}
+  .info-section .eyebrow{color:var(--gold);}
+  .info-section h2{
+    font-family:var(--font-display); font-weight:800;
+    font-size:clamp(1.6rem, 4vw, 2.4rem); margin:.5rem 0 2rem;
+  }
+  .info-grid{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem;
+  }
+  @media (max-width:800px){.info-grid{grid-template-columns:1fr;}}
+  .info-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.14);
+    border-radius:20px;
+    padding:1.4rem 1.5rem;
+  }
+  .info-card .k{font-family:var(--font-mono); font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:var(--violet-glow);}
+  .info-card .v{font-family:var(--font-display); font-weight:700; font-size:1.1rem; margin-top:.5rem;}
+  .info-card .v small{display:block; font-family:var(--font-body); font-weight:500; font-size:.82rem; color:#b9b0cc; margin-top:.3rem;}
+
+  /* ---------- HISTORY ---------- */
+  .history-section{background:var(--off-white);}
+  .history-section .eyebrow{color:var(--violet-electric);}
+  .history-section h2{
+    font-family:var(--font-display); font-weight:800;
+    font-size:clamp(1.6rem, 4vw, 2.4rem); margin:.5rem 0 2rem;
+  }
+  .history-grid{display:grid; grid-template-columns:1fr 1fr; gap:1.2rem;}
+  @media (max-width:700px){.history-grid{grid-template-columns:1fr;}}
+  .history-card{
+    background:#fff; border:1px solid #e6e1f2; border-radius:20px; padding:1.6rem;
+    box-shadow:0 10px 30px rgba(27,11,59,.05);
+  }
+  .history-card .tag{
+    font-family:var(--font-mono); font-size:.72rem; text-transform:uppercase; letter-spacing:.1em;
+    color:var(--violet-electric); font-weight:700;
+  }
+  .history-card p{margin-top:.6rem; line-height:1.55; font-size:.95rem; color:#3a3350;}
+
+  /* ---------- STORYLINES ---------- */
+  .storyline-section{background:var(--ink); color:var(--off-white);}
+  .storyline-section .eyebrow{color:var(--gold);}
+  .storyline-section h2{
+    font-family:var(--font-display); font-weight:800;
+    font-size:clamp(1.6rem, 4vw, 2.4rem); margin:.5rem 0 2rem;
+  }
+  .storyline-grid{display:grid; grid-template-columns:1fr 1fr; gap:1.2rem;}
+  @media (max-width:800px){.storyline-grid{grid-template-columns:1fr;}}
+  .storyline-card{
+    background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14);
+    border-radius:22px; padding:1.8rem;
+  }
+  .storyline-card .flag{font-size:1.8rem; margin-bottom:.6rem;}
+  .storyline-card h3{font-family:var(--font-display); font-weight:700; font-size:1.2rem; margin-bottom:.9rem;}
+  .storyline-card ul{list-style:none; display:flex; flex-direction:column; gap:.7rem;}
+  .storyline-card li{
+    font-size:.92rem; line-height:1.5; color:#d8d2e5;
+    padding-left:1.1rem; position:relative;
+  }
+  .storyline-card li::before{
+    content:"—"; position:absolute; left:0; color:var(--violet-glow);
+  }
+  .storyline-card li strong{color:#fff;}
 
   /* ---------- PREDICTIONS ---------- */
   .predict-section{background:var(--off-white);}
@@ -298,13 +381,13 @@
 
 <section class="hero">
   <div class="hero-content">
-    <p class="eyebrow">Round of 16 · FIFA World Cup 2026</p>
+    <p class="eyebrow">Huitièmes de finale · FIFA World Cup 2026</p>
     <h1>THE CLASH<br>OF <span>PRIDE</span></h1>
-    <p class="matchup">États-Unis — Bosnie-Herzégovine</p>
+    <p class="matchup">🇺🇸 États-Unis — Belgique 🇧🇪</p>
     <div class="meta-row">
-      <span class="pill">📅 Jeudi 2 juillet 2026</span>
-      <span class="pill">📍 San Francisco Bay Area</span>
-      <span class="pill">⚽ Coup d'envoi 18h00</span>
+      <span class="pill">📅 Lundi 6 juillet 2026</span>
+      <span class="pill">📍 Lumen Field, Seattle</span>
+      <span class="pill">⚽ Coup d'envoi 17h00 PT</span>
     </div>
     <div class="cta-row">
       <a href="#predict" class="btn btn-primary">Fais ton pronostic</a>
@@ -315,14 +398,15 @@
 
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    ROUND OF 16 <span>•</span> 2 JUILLET 2026 <span>•</span> SAN FRANCISCO BAY AREA <span>•</span> THE CLASH OF PRIDE <span>•</span>
-    ROUND OF 16 <span>•</span> 2 JUILLET 2026 <span>•</span> SAN FRANCISCO BAY AREA <span>•</span> THE CLASH OF PRIDE <span>•</span>
+    HUITIÈMES DE FINALE <span>•</span> USA VS BELGIQUE <span>•</span> LUNDI 6 JUILLET · SEATTLE <span>•</span> REVANCHE DE 2014 <span>•</span> THE CLASH OF PRIDE <span>•</span>
+    HUITIÈMES DE FINALE <span>•</span> USA VS BELGIQUE <span>•</span> LUNDI 6 JUILLET · SEATTLE <span>•</span> REVANCHE DE 2014 <span>•</span> THE CLASH OF PRIDE <span>•</span>
   </div>
 </div>
 
 <section class="countdown-section" id="countdown">
   <div class="wrap">
     <h2>Coup d'envoi dans</h2>
+    <p class="sub">Lundi 6 juillet — 17h00 PT · 20h00 ET · 00h00 GMT (mar. 7 juillet) · 02h00 CET (mar. 7 juillet)</p>
     <div class="clock" id="clock">
       <div class="clock-unit"><div class="num" id="cd-days">00</div><div class="lbl">Jours</div></div>
       <div class="clock-unit"><div class="num" id="cd-hours">00</div><div class="lbl">Heures</div></div>
@@ -332,20 +416,87 @@
   </div>
 </section>
 
+<section class="info-section">
+  <div class="wrap">
+    <p class="eyebrow">Infos pratiques</p>
+    <h2>Comment suivre le match</h2>
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="k">Lieu</div>
+        <div class="v">Lumen Field <small>Seattle Stadium</small></div>
+      </div>
+      <div class="info-card">
+        <div class="k">Enjeu</div>
+        <div class="v">Une place en quarts <small>Le vainqueur affronte Espagne–Portugal</small></div>
+      </div>
+      <div class="info-card">
+        <div class="k">Diffusion</div>
+        <div class="v">FOX · FOX One <small>Europe/Afrique : TF1, beIN Sports, RTBF</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="history-section">
+  <div class="wrap">
+    <p class="eyebrow">Face-à-face</p>
+    <h2>Une revanche historique</h2>
+    <div class="history-grid">
+      <div class="history-card">
+        <p class="tag">Mondial 2014 · Huitièmes de finale</p>
+        <p>La Belgique avait éliminé les États-Unis (2-1 après prolongations) à ce même stade de la compétition, malgré une prestation légendaire du gardien américain Tim Howard (16 arrêts).</p>
+      </div>
+      <div class="history-card">
+        <p class="tag">Mars 2026 · Match amical</p>
+        <p>Dernier affrontement en date entre les deux sélections : victoire large de la Belgique, 5-2.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="storyline-section">
+  <div class="wrap">
+    <p class="eyebrow">Forces en présence</p>
+    <h2>Les clés du match</h2>
+    <div class="storyline-grid">
+      <div class="storyline-card">
+        <div class="flag">🇺🇸</div>
+        <h3>États-Unis</h3>
+        <ul>
+          <li>Portés par un fort avantage à domicile sous la direction de <strong>Mauricio Pochettino</strong>.</li>
+          <li>Ont éliminé la Bosnie-Herzégovine 2-0 au tour précédent.</li>
+          <li>Coup dur : l'attaquant <strong>Folarin Balogun</strong> est suspendu après un carton rouge.</li>
+          <li><strong>Christian Pulisic</strong> (capitaine) et le jeune <strong>Sebastian Berhalter</strong> devront porter le leadership offensif.</li>
+        </ul>
+      </div>
+      <div class="storyline-card">
+        <div class="flag">🇧🇪</div>
+        <h3>Belgique</h3>
+        <ul>
+          <li>Revient de très loin après une victoire in extremis 3-2 contre le Sénégal, en effaçant un retard de deux buts.</li>
+          <li><strong>Kevin De Bruyne</strong> (35 ans), le maître à jouer, montre des signes de fatigue physique.</li>
+          <li><strong>Leandro Trossard</strong> est l'homme en forme du tournoi (2 buts, 1 passe décisive).</li>
+          <li>Épaulé par la puissance de <strong>Romelu Lukaku</strong> en attaque.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="predict-section" id="predict">
   <div class="wrap">
     <div class="predict-header">
       <p class="eyebrow">Sois dans le match</p>
       <h2>Fais ton pronostic</h2>
-      <p>Trois défis rapides. Ton choix reste enregistré sur cet appareil — reviens après le coup de sifflet final pour voir si tu avais vu juste.</p>
+      <p>Trois défis rapides sur USA vs Belgique. Ton choix reste enregistré sur cet appareil — reviens après le coup de sifflet final pour voir si tu avais vu juste.</p>
     </div>
 
     <div class="card">
       <h3>🏆 Qui va l'emporter ?</h3>
       <div class="vote-options" id="winner-vote">
         <button class="vote-btn" data-choice="usa">🇺🇸 États-Unis</button>
-        <button class="vote-btn" data-choice="draw">🤝 Match nul</button>
-        <button class="vote-btn" data-choice="bih">🇧🇦 Bosnie-Herzégovine</button>
+        <button class="vote-btn" data-choice="draw">🤝 Match nul (prolongations)</button>
+        <button class="vote-btn" data-choice="bel">🇧🇪 Belgique</button>
       </div>
       <p class="vote-feedback" id="winner-feedback"></p>
     </div>
@@ -356,8 +507,8 @@
         <span class="team-lbl">🇺🇸 États-Unis</span>
         <input class="score-input" type="number" min="0" max="15" id="score-usa" required>
         <span class="score-vs">—</span>
-        <input class="score-input" type="number" min="0" max="15" id="score-bih" required>
-        <span class="team-lbl">🇧🇦 Bosnie-Herzégovine</span>
+        <input class="score-input" type="number" min="0" max="15" id="score-bel" required>
+        <span class="team-lbl">🇧🇪 Belgique</span>
       </form>
       <button class="btn btn-primary score-submit" id="score-submit-btn">Valider mon pronostic</button>
       <p class="score-result" id="score-result"></p>
@@ -366,8 +517,8 @@
     <div class="card">
       <h3>⭐ Homme du match ?</h3>
       <div class="motm-options" id="motm-vote">
-        <button class="motm-btn" data-choice="pulisic">Christian Pulisic<span class="sub">Capitaine, USA</span></button>
-        <button class="motm-btn" data-choice="dzeko">Edin Džeko<span class="sub">Capitaine, Bosnie-Herzégovine</span></button>
+        <button class="motm-btn" data-choice="pulisic">Christian Pulisic<span class="sub">Capitaine, États-Unis</span></button>
+        <button class="motm-btn" data-choice="trossard">Leandro Trossard<span class="sub">Ailier, Belgique</span></button>
       </div>
     </div>
 
@@ -383,8 +534,8 @@
     <p class="eyebrow">Plus qu'un match</p>
   </div>
   <div>
-    <blockquote>« Deux nations, une seule nuit. Un pays qui rêve de confirmer sa place parmi les grands, un autre qui refuse de baisser les yeux devant les favoris. »</blockquote>
-    <p>Home soil contre esprit d'outsider. Ce Round of 16 n'est pas qu'une étape du tableau — c'est un test de caractère pour deux générations de joueurs.</p>
+    <blockquote>« En 2014, la Belgique a brisé le rêve américain. Douze ans plus tard, les États-Unis jouent à domicile — et comptent bien écrire une autre fin. »</blockquote>
+    <p>Home soil contre expérience européenne. Ces huitièmes de finale ne sont pas qu'une étape du tableau — c'est un règlement de comptes attendu depuis 2014.</p>
   </div>
 </section>
 
@@ -396,12 +547,12 @@
 </section>
 
 <footer>
-  <p>THE CLASH OF PRIDE — Round of 16, FIFA World Cup 2026 · Page non officielle, réalisée pour l'ambiance du match.</p>
+  <p>THE CLASH OF PRIDE — Huitièmes de finale, FIFA World Cup 2026 · Page non officielle, réalisée pour l'ambiance du match.</p>
 </footer>
 
 <script>
   // ---------- Countdown ----------
-  const kickoff = new Date("2026-07-02T18:00:00-07:00").getTime();
+  const kickoff = new Date("2026-07-06T17:00:00-07:00").getTime(); // USA vs Belgique, Lumen Field, Seattle
   function updateClock(){
     const now = Date.now();
     let diff = kickoff - now;
@@ -428,10 +579,10 @@
   setInterval(updateClock, 1000);
 
   // ---------- Winner vote ----------
-  const winnerLabels = {usa:'États-Unis 🇺🇸', draw:'un match nul 🤝', bih:'la Bosnie-Herzégovine 🇧🇦'};
+  const winnerLabels = {usa:'États-Unis 🇺🇸', draw:'un match nul (prolongations) 🤝', bel:'la Belgique 🇧🇪'};
   const winnerButtons = document.querySelectorAll('#winner-vote .vote-btn');
   const winnerFeedback = document.getElementById('winner-feedback');
-  let myWinnerPick = localStorage.getItem('cop_winner_pick');
+  let myWinnerPick = localStorage.getItem('cop_winner_pick_bel');
 
   function paintWinner(){
     winnerButtons.forEach(b => b.classList.toggle('selected', b.dataset.choice === myWinnerPick));
@@ -442,7 +593,7 @@
   winnerButtons.forEach(btn => {
     btn.addEventListener('click', () => {
       myWinnerPick = btn.dataset.choice;
-      localStorage.setItem('cop_winner_pick', myWinnerPick);
+      localStorage.setItem('cop_winner_pick_bel', myWinnerPick);
       paintWinner();
       updateShareNote();
     });
@@ -453,42 +604,42 @@
   const scoreForm = document.getElementById('score-form');
   const scoreResult = document.getElementById('score-result');
   const scoreUsaInput = document.getElementById('score-usa');
-  const scoreBihInput = document.getElementById('score-bih');
-  let mySavedScore = JSON.parse(localStorage.getItem('cop_score_pick') || 'null');
+  const scoreBelInput = document.getElementById('score-bel');
+  let mySavedScore = JSON.parse(localStorage.getItem('cop_score_pick_bel') || 'null');
   if(mySavedScore){
     scoreUsaInput.value = mySavedScore.usa;
-    scoreBihInput.value = mySavedScore.bih;
+    scoreBelInput.value = mySavedScore.bel;
   }
   document.getElementById('score-submit-btn').addEventListener('click', (e) => {
     e.preventDefault();
     if(!scoreForm.reportValidity()) return;
     const usa = parseInt(scoreUsaInput.value, 10);
-    const bih = parseInt(scoreBihInput.value, 10);
-    mySavedScore = {usa, bih};
-    localStorage.setItem('cop_score_pick', JSON.stringify(mySavedScore));
+    const bel = parseInt(scoreBelInput.value, 10);
+    mySavedScore = {usa, bel};
+    localStorage.setItem('cop_score_pick_bel', JSON.stringify(mySavedScore));
     let msg;
-    if(usa > bih) msg = `Score serré ou correction, tu paries sur ${usa}-${bih} pour les États-Unis. Audacieux.`;
-    else if(bih > usa) msg = `${bih}-${usa} pour la Bosnie-Herzégovine — tu crois à l'exploit.`;
-    else msg = `${usa}-${bih}, tu vois un match nul et suspendu jusqu'au bout.`;
+    if(usa > bel) msg = `Tu paries sur ${usa}-${bel} pour les États-Unis. La revanche de 2014, en direct.`;
+    else if(bel > usa) msg = `${bel}-${usa} pour la Belgique — tu crois à la loi des séries.`;
+    else msg = `${usa}-${bel}, tu vois un match nul et des prolongations à suspense.`;
     scoreResult.textContent = msg;
     scoreResult.style.display = 'block';
     updateShareNote();
   });
   if(mySavedScore){
-    scoreResult.textContent = `Pronostic enregistré : ${mySavedScore.usa}-${mySavedScore.bih}.`;
+    scoreResult.textContent = `Pronostic enregistré : ${mySavedScore.usa}-${mySavedScore.bel}.`;
     scoreResult.style.display = 'block';
   }
 
   // ---------- MOTM ----------
   const motmButtons = document.querySelectorAll('#motm-vote .motm-btn');
-  let myMotm = localStorage.getItem('cop_motm_pick');
+  let myMotm = localStorage.getItem('cop_motm_pick_bel');
   function paintMotm(){
     motmButtons.forEach(b => b.classList.toggle('selected', b.dataset.choice === myMotm));
   }
   motmButtons.forEach(btn => {
     btn.addEventListener('click', () => {
       myMotm = btn.dataset.choice;
-      localStorage.setItem('cop_motm_pick', myMotm);
+      localStorage.setItem('cop_motm_pick_bel', myMotm);
       paintMotm();
     });
   });
@@ -508,8 +659,8 @@
       shareNote.textContent = 'Choisis d\'abord un vainqueur ⬆️';
       return;
     }
-    const scoreTxt = mySavedScore ? `${mySavedScore.usa}-${mySavedScore.bih}` : '?';
-    const text = `Mon pronostic pour USA vs Bosnie-Herzégovine (Round of 16, World Cup 2026) : ${winnerLabels[myWinnerPick]}, score ${scoreTxt}. Et toi ?`;
+    const scoreTxt = mySavedScore ? `${mySavedScore.usa}-${mySavedScore.bel}` : '?';
+    const text = `Mon pronostic pour USA vs Belgique (Huitièmes de finale, World Cup 2026) : ${winnerLabels[myWinnerPick]}, score ${scoreTxt}. Et toi ?`;
     if(navigator.share){
       try{ await navigator.share({text, title:'The Clash of Pride'}); }
       catch(e){ /* user cancelled */ }
